@@ -13,6 +13,18 @@ project:
       children:
         - file: tutorials/W1D1_Example/W1D1_Tutorial1.md
         - file: tutorials/W1D1_Example/further_reading.md
+    - file: tutorials/W1D2/intro.md
+      children:
+        - file: tutorials/W1D2/W1D2_Tutorial1.md
+    - file: tutorials/W1D3/intro.md
+      children:
+        - file: tutorials/W1D3/W1D3_Tutorial1.md
+    - file: tutorials/W1D4/intro.md
+      children:
+        - file: tutorials/W1D4/W1D4_Tutorial1.md
+    - file: tutorials/W1D5/intro.md
+      children:
+        - file: tutorials/W1D5/W1D5_Tutorial1.md
     - file: projects/project_intro.md
 site:
   template: book-theme
