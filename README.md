@@ -8,11 +8,11 @@ the website, student and instructor notebooks, and solution files.
 
 Do these once, after pushing this repository to GitHub.
 
-- [ ] **Make the repository public.** Colab and Kaggle read the notebooks from raw GitHub URLs.
-- [ ] **Turn on GitHub Pages.** Settings → Pages → **Source: GitHub Actions**. Add the custom domain there if you have one (no `CNAME` file needed).
-- [ ] **Allow workflows to push.** Settings → Actions → General → Workflow permissions → **Read and write**. CI publishes the generated notebooks to the `notebooks-branch` branch, which it creates on the first run.
-- [ ] **Push to `main`.** The `Course` workflow publishes the notebooks and the site.
-- [ ] **Set up pull request previews** (Cloudflare Pages):
+- [x] **Make the repository public.** Colab and Kaggle read the notebooks from raw GitHub URLs.
+- [x] **Turn on GitHub Pages.** Settings → Pages → **Source: GitHub Actions**. Add the custom domain there if you have one (no `CNAME` file needed).
+- [x] **Allow workflows to push.** Settings → Actions → General → Workflow permissions → **Read and write**. CI publishes the generated notebooks to the `notebooks-branch` branch, which it creates on the first run.
+- [x] **Push to `main`.** The `Course` workflow publishes the notebooks and the site.
+- [x] **Set up pull request previews** (Cloudflare Pages):
   1. In Cloudflare, create an API token (My Profile → API Tokens → Custom token) with **Account → Cloudflare Pages → Edit**, and note your account ID (Workers & Pages overview).
   2. In the repository (Settings → Secrets and variables → Actions), add the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`, and the variable `CLOUDFLARE_PROJECT` (the Pages project name; the first preview creates it).
 
