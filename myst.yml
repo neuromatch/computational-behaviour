@@ -25,7 +25,25 @@ project:
     - file: tutorials/W1D5/intro.md
       children:
         - file: tutorials/W1D5/W1D5_Tutorial1.md
+    - file: tutorials/W2D1_Example/chapter_intro.md
+      children:
+        - file: tutorials/W2D1_Example/W2D1_Tutorial1.md
+        - file: tutorials/W2D1_Example/further_reading.md
+    - file: tutorials/W2D2/intro.md
+      children:
+        - file: tutorials/W2D2/W2D2_Tutorial1.md
+    - file: tutorials/W2D3/intro.md
+      children:
+        - file: tutorials/W2D3/W2D3_Tutorial1.md
+    - file: tutorials/W2D4/intro.md
+      children:
+        - file: tutorials/W2D4/W2D4_Tutorial1.md
+    - file: tutorials/W2D5/intro.md
+      children:
+        - file: tutorials/W2D5/W2D5_Tutorial1.md
     - file: projects/project_intro.md
+      children:
+        - file: projects/project_example.md
 site:
   template: book-theme
   options:
