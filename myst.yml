@@ -12,35 +12,84 @@ project:
     - file: tutorials/W1D1_Example/chapter_intro.md
       children:
         - file: tutorials/W1D1_Example/W1D1_Tutorial1.md
+        - file: tutorials/W1D1_Example/W1D1_Tutorial2.md
+        - file: tutorials/W1D1_Example/W1D1_Tutorial3.md         
+        - file: tutorials/W1D1_Example/W1D1_Tutorial4.md         
+        - file: tutorials/W1D1_Example/W1D1_Tutorial5.md         
+        - file: tutorials/W1D1_Example/W1D1_Tutorial6.md         
         - file: tutorials/W1D1_Example/further_reading.md
     - file: tutorials/W1D2/intro.md
       children:
         - file: tutorials/W1D2/W1D2_Tutorial1.md
+        - file: tutorials/W1D2/W1D2_Tutorial2.md
+        - file: tutorials/W1D2/W1D2_Tutorial3.md
+        - file: tutorials/W1D2/W1D2_Tutorial4.md
+        - file: tutorials/W1D2/W1D2_Tutorial5.md
+        - file: tutorials/W1D2/W1D2_Tutorial6.md
     - file: tutorials/W1D3/intro.md
       children:
         - file: tutorials/W1D3/W1D3_Tutorial1.md
+        - file: tutorials/W1D3/W1D3_Tutorial2.md
+        - file: tutorials/W1D3/W1D3_Tutorial3.md
+        - file: tutorials/W1D3/W1D3_Tutorial4.md
+        - file: tutorials/W1D3/W1D3_Tutorial5.md
+        - file: tutorials/W1D3/W1D3_Tutorial6.md
     - file: tutorials/W1D4/intro.md
       children:
         - file: tutorials/W1D4/W1D4_Tutorial1.md
+        - file: tutorials/W1D4/W1D4_Tutorial2.md
+        - file: tutorials/W1D4/W1D4_Tutorial3.md
+        - file: tutorials/W1D4/W1D4_Tutorial4.md
+        - file: tutorials/W1D4/W1D4_Tutorial5.md
+        - file: tutorials/W1D4/W1D4_Tutorial6.md
     - file: tutorials/W1D5/intro.md
       children:
         - file: tutorials/W1D5/W1D5_Tutorial1.md
+        - file: tutorials/W1D5/W1D5_Tutorial2.md
+        - file: tutorials/W1D5/W1D5_Tutorial3.md
+        - file: tutorials/W1D5/W1D5_Tutorial4.md
+        - file: tutorials/W1D5/W1D5_Tutorial5.md
+        - file: tutorials/W1D5/W1D5_Tutorial6.md
     - file: tutorials/W2D1_Example/chapter_intro.md
       children:
-        - file: tutorials/W2D1_Example/W2D1_Tutorial1.md
-        - file: tutorials/W2D1_Example/further_reading.md
+        - file: tutorials/W2D1/W2D1_Tutorial1.md
+        - file: tutorials/W2D1/W2D1_Tutorial2.md
+        - file: tutorials/W2D1/W2D1_Tutorial3.md
+        - file: tutorials/W2D1/W2D1_Tutorial4.md
+        - file: tutorials/W2D1/W2D1_Tutorial5.md
+        - file: tutorials/W2D1/W2D1_Tutorial5.md
     - file: tutorials/W2D2/intro.md
       children:
         - file: tutorials/W2D2/W2D2_Tutorial1.md
+        - file: tutorials/W2D2/W2D2_Tutorial2.md
+        - file: tutorials/W2D2/W2D2_Tutorial3.md
+        - file: tutorials/W2D2/W2D2_Tutorial4.md
+        - file: tutorials/W2D2/W2D2_Tutorial5.md
+        - file: tutorials/W2D2/W2D2_Tutorial6.md
     - file: tutorials/W2D3/intro.md
       children:
         - file: tutorials/W2D3/W2D3_Tutorial1.md
+        - file: tutorials/W2D3/W2D3_Tutorial2.md
+        - file: tutorials/W2D3/W2D3_Tutorial3.md
+        - file: tutorials/W2D3/W2D3_Tutorial4.md
+        - file: tutorials/W2D3/W2D3_Tutorial5.md
+        - file: tutorials/W2D3/W2D3_Tutorial6.md
     - file: tutorials/W2D4/intro.md
       children:
         - file: tutorials/W2D4/W2D4_Tutorial1.md
+        - file: tutorials/W2D4/W2D4_Tutorial2.md
+        - file: tutorials/W2D4/W2D4_Tutorial3.md
+        - file: tutorials/W2D4/W2D4_Tutorial4.md
+        - file: tutorials/W2D4/W2D4_Tutorial5.md
+        - file: tutorials/W2D4/W2D4_Tutorial6.md
     - file: tutorials/W2D5/intro.md
       children:
         - file: tutorials/W2D5/W2D5_Tutorial1.md
+        - file: tutorials/W2D5/W2D5_Tutorial2.md
+        - file: tutorials/W2D5/W2D5_Tutorial3.md
+        - file: tutorials/W2D5/W2D5_Tutorial4.md
+        - file: tutorials/W2D5/W2D5_Tutorial5.md
+        - file: tutorials/W2D5/W2D5_Tutorial6.md
     - file: projects/project_intro.md
       children:
         - file: projects/project_example.md
